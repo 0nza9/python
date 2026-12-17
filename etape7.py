@@ -1,15 +1,5 @@
-# Étape 7 - PyBank : recherche, tri et démo
-#
-# 1. Au pire n comparaisons, au mieux 1 (en s'arrêtant au premier trouvé).
-# 2. Pour la première position, on peut s'arrêter : break est court, un drapeau
-#    "trouve" dans un while rend la condition d'arrêt visible.
-# 3. Ne pas s'arrêter et noter chaque position dans une liste.
-# 4. Avec 5, 1, 4, 2 : 5<->1, 5<->4, 5<->2, puis 4<->2.
-# 5. a, b = b, a
-# 6. A la fin. Au maximum n - 1 passages.
-# 7. Les derniers éléments sont déjà à leur place.
-# 8. Pour garder l'ordre chronologique de l'historique.
-# Bonus : sur une liste déjà triée, 1 passage au lieu de n - 1.
+# Étape 7 PyBank : recherche, tri et démo
+
 
 def somme(liste):
     total = 0
