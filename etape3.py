@@ -1,19 +1,5 @@
-# Étape 3 - Code PIN et menu
-#
-# 1. Un compteur (essais) et un drapeau (code_ok).
-# 2. On s'arrête si le code est bon ou après 3 essais :
-#    while essais < 3 and not code_ok
-# 3. Trace (faux, faux, bon), valeurs à la fin de chaque tour :
-#    essais | saisie | code_ok
-#       1   | "0000" | False
-#       2   | "1111" | False
-#       3   | "1234" | True
-# 4. La condition du while : les deux cas d'arrêt se lisent au même endroit.
-# 5. Une boucle while.
-# 6. saisie <- lire ; TANT QUE saisie n'est pas un nombre : saisie <- lire
-# 7. Avant le menu, et le menu seulement si code_ok est vrai.
-# isdigit() refuse les négatifs et les virgules : pas gênant ici,
-# les montants sont des entiers positifs.
+# Étape 3 Code PIN et menu
+
 
 CODE_PIN = "1234"
 essais = 0

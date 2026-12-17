@@ -1,11 +1,5 @@
 # Étape 6 - Fonctions
-#
-# 1. Voir les fonctions ci-dessous : un nom, des paramètres, une valeur renvoyée.
-# 2. return permet de réutiliser le résultat. Avec un print dans somme(),
-#    on ne pourrait pas calculer une moyenne à partir du total.
-# 3. NameError : la variable n'existe que dans la portée de la fonction.
-# 4. La fonction reste indépendante et testable ; le programme principal
-#    décide quoi faire du nouveau solde.
+
 
 def somme(liste):
     total = 0

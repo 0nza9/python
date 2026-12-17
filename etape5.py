@@ -1,15 +1,7 @@
-# Étape 5 - Historique et statistiques
-#
-# 1. La somme de la liste donne directement la variation du solde.
-# 2. Un accumulateur total, qui commence à 0.
-# 3. Avec 0, le maximum d'une liste toute négative serait faux (0 n'y est pas).
-#    La valeur toujours correcte est le premier élément de la liste.
-#    Ici on utilise None : "aucun dépôt trouvé pour l'instant".
-# 4. On compte les valeurs < 0, moyenne = total retiré / nombre de retraits.
-# 5. Afficher "Aucune opération". Sans test, la division de la moyenne planterait.
-# 6. historique[-3:]
+# Étape 5  Historique et statistiques
 
-historique = [200, -50, -100, 300, -20]   # tester aussi [-10, -40] et []
+
+historique = [200, -50, -100, 300, -20]  
 
 if len(historique) == 0:
     print("Aucune opération")
